@@ -1,0 +1,44 @@
+[
+  {
+    "id": "a5680c61-4fa4-422d-bc9e-8c4a804d61a0",
+    "nickname": "채린",
+    "score": 545,
+    "grade": "D",
+    "createdAt": "2026-12-19T12:24:43.417Z"
+  },
+  {
+    "id": "4d4f7db1-0a7a-43e1-9cee-6bc3fcc8bfa0",
+    "nickname": "채채",
+    "score": 806,
+    "grade": "D",
+    "createdAt": "2026-12-19T12:43:43.567Z"
+  },
+  {
+    "id": "5c9f005e-c9d0-40db-bba6-89cbcba2dbb8",
+    "nickname": "채채",
+    "score": 722,
+    "grade": "B",
+    "createdAt": "2026-12-19T12:52:28.441Z"
+  },
+  {
+    "id": "6c43994b-38b7-4f52-95f2-9ee986407cc4",
+    "nickname": "ㅎㅎ",
+    "score": 789,
+    "grade": "B",
+    "createdAt": "2026-12-19T13:16:10.414Z"
+  },
+  {
+    "id": "c20fa19e-4031-4b62-9ca3-e7b40ba8df03",
+    "nickname": "ㅊㄹ",
+    "score": 864,
+    "grade": "B",
+    "createdAt": "2026-12-19T13:21:41.802Z"
+  },
+  {
+    "id": "0c7b4a12-3f0c-436a-ad58-2a9e46cbe2dc",
+    "nickname": "ㅈㅊㄹ",
+    "score": 927,
+    "grade": "A",
+    "createdAt": "2026-12-19T13:26:34.995Z"
+  }
+]
