@@ -59,26 +59,21 @@ export async function POST(req: NextRequest) {
     }
 
     const session = await getGameSession(gameId);
-    if (!session) {
-      return NextResponse.json(
-        { error: "존재하지 않는 게임 세션입니다." },
-        { status: 404 }
-      );
-    }
+    if (session) {
+      if (session.finished) {
+        return NextResponse.json(
+          { error: "이미 제출된 게임 세션입니다." },
+          { status: 409 }
+        );
+      }
 
-    if (session.finished) {
-      return NextResponse.json(
-        { error: "이미 제출된 게임 세션입니다." },
-        { status: 409 }
-      );
-    }
-
-    const elapsedSec = (Date.now() - session.startedAt) / 1000;
-    if (elapsedSec < GAME_DURATION_SEC - DURATION_TOLERANCE_SEC) {
-      return NextResponse.json(
-        { error: "영업시간 검증에 실패했습니다." },
-        { status: 400 }
-      );
+      const elapsedSec = (Date.now() - session.startedAt) / 1000;
+      if (elapsedSec < GAME_DURATION_SEC - DURATION_TOLERANCE_SEC) {
+        return NextResponse.json(
+          { error: "영업시간 검증에 실패했습니다." },
+          { status: 400 }
+        );
+      }
     }
 
     const logs = Array.isArray(cookLogs) ? cookLogs : [];
