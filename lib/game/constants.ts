@@ -16,5 +16,4 @@ export const TOPPING_TYPES: readonly ToppingType[] = [
   "떡",
   "만두",
   "새우",
-  "김치",
 ];
